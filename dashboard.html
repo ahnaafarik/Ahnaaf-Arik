@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>US-Bangla Employee Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="topbar">
+        <h2>US-Bangla Airlines</h2>
+
+        <div class="employee-details">
+            <span id="displayID"></span>
+            <span id="displayEmail"></span>
+        </div>
+    </nav>
+
+    <main class="dashboard">
+        <h1>Welcome to the Employee Portal</h1>
+        <p>You have successfully created your demo account.</p>
+    </main>
+
+    <script src="script.js"></script>
+
+    <script>
+        document.getElementById("displayID").textContent =
+            "Employee ID: " + (localStorage.getItem("employeeID") || "Not found");
+
+        document.getElementById("displayEmail").textContent =
+            localStorage.getItem("email") || "Not found";
+    </script>
+
+</body>
+</html>
